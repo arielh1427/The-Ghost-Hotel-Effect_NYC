@@ -29,13 +29,11 @@ Do neighbourhoods with more unhosted, entire-unit Airbnb listings have higher fe
 
 ## Findings
 
-> Preliminary. Update after rerunning with missing hotel and subway counts set to 0.
-
 - No positive association between entire unit ratio and felony rate in the raw data.
 - With controls, the association becomes slightly negative, likely reflecting neighbourhood composition (such as affluence) rather than a protective effect.
 - Hotel and subway density are the strongest predictors, likely capturing visitor-heavy areas where per capita rates are inflated.
 - Lower crime *density* in High Availability NTAs mostly reflects lower population density, not lower risk per resident.
-- Availability model results: `[add]`
+
 
 ## Limitations
 
@@ -48,4 +46,3 @@ pip install -r requirements.txt
 jupyter notebook notebooks/<your-notebook>.ipynb
 ```
 
-**Author:** `[Your name]` · `[LinkedIn / email]`
