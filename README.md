@@ -18,7 +18,6 @@ Do neighbourhoods with more unhosted, entire-unit Airbnb listings have higher fe
 - NYPD Seven Major Felony Offenses (2019)
 - NTA population, hotel, and subway entrance data
 
-`[Add source links.]`
 
 ## Approach
 
@@ -38,11 +37,4 @@ Do neighbourhoods with more unhosted, entire-unit Airbnb listings have higher fe
 ## Limitations
 
 Observational data from one year and one city, so associations only. Availability is a host-set proxy for vacancy. Per capita rates are inflated where few people live but many visit. No income or poverty controls.
-
-## Run It
-
-```bash
-pip install -r requirements.txt
-jupyter notebook notebooks/<your-notebook>.ipynb
-```
 
